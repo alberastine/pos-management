@@ -1,0 +1,5 @@
+{
+  "name": "Supabase Inventory & POS",
+  "description": "A secure, admin-only Inventory and POS system using Supabase, React, and Tailwind CSS. Features full CRUD, stock management, and sales analytics.",
+  "requestFramePermissions": []
+}
